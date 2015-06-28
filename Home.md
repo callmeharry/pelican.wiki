@@ -31,4 +31,11 @@ status | int | 系统状态， 0 表示正常，-1 表示内部错误，其他�
 message | string | 具体的状态信息
 data | json object | 具体的数据
 
+### 全局返回错误
+
+status | message
+----|-----
+1|没有权限
+
+
 
