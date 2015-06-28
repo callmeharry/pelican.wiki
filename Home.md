@@ -1,5 +1,15 @@
-API全局返回说明
+API全局说明
 --
+
+### 发送的参数
+
+除登录外每次请求都要发送`token`
+
+字段 | 说明
+----|---
+token | 识别用户的token
+
+### 响应
 
 ```json
 {
@@ -20,3 +30,5 @@ apiVersion| string | API version
 status | int | 系统状态， 0 表示正常，-1 表示内部错误，其他自定
 message | string | 具体的状态信息
 data | json object | 具体的数据
+
+
