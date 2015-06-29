@@ -18,13 +18,15 @@ token | 用户token
 			"mailId":"123123",
 			"title": "邮件1标题",
 			"content": "邮件1内容",
-			"senderName": "苍井空"
+			"senderName": "苍井空",
+			"receiveTime":"2015-6-29T13:00"
 		},
 		{
 			"mailId":"123321",
 			"title": "邮件2标题",
 			"content": "邮件2内容",
-			"senderName": "天海翼"
+			"senderName": "天海翼",
+			"receiveTime":"2015-6-29T13:00"
 		}
 	]
 }
