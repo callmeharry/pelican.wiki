@@ -121,10 +121,11 @@ status | message
 
 ### 参数
 
-字段 | 说明
-----|---
-id | 邮件id
-receiverId | 邮件处理人员Id
+字段 | 类型 | 说明
+----|-----|----
+id|string|邮件id
+receiverId | json数组 | 邮件处理人员id，可能为一个或多个
+
 
 ### 响应
 
