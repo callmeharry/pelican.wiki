@@ -1,11 +1,12 @@
 /distribution/getMailList `POST`
 --
 
+获取企业邮箱中所有邮件的列表
+
 ### 参数
 
 字段 | 说明
 ----|---
-type | 类型
 page | 第几页
 limit| 每页多少条
 
@@ -19,7 +20,7 @@ limit| 每页多少条
 	"status": 0,
 	"message": "邮件列表获取成功",
 	"data": {
-		"total": "10",
+		"count": "10",
                 "items": [{ "id": "2",
                             "sender": "某人",
                             "subject": "求职申请",
@@ -46,6 +47,8 @@ isHandled | boolean | 是否已处理，默认为false
 
 /distribution/getMailInfo `POST`
 --
+
+获取特定邮件的内容
 
 ### 参数
 
@@ -76,8 +79,45 @@ status | message
 ----|-----
 101|邮件内容获取失败
 
+/admin/handlers `GET`
+--
+
+获取系统中的邮件处理用户列表
+
+
+### 响应
+
+#### 获取成功
+
+```json
+"apiVersion": "1.0",
+"status": 0,
+"message": "获取成功",
+"data": {
+	"count": 123,
+	"users": [{
+		"id": "klasdjflksajf",
+		"username": "sss",
+		"role": "邮件处理人员"
+	}, {
+		"id": "klasdjflksajf",
+		"username": "sss",
+		"role": "邮件处理人员"
+	}]
+}
+```
+
+#### 获取失败
+
+status | message
+----|-----
+101|获取失败
+
+
 /distribution/distributeMail `POST`
 --
+
+将邮件分发给特定处理人员
 
 ### 参数
 
@@ -100,4 +140,7 @@ status | message
 ----|-----
 102|邮件分发失败
 
+#### 补充说明
+
+邮件分发成功时，需要将该邮件的isHandled字段设为true
 
