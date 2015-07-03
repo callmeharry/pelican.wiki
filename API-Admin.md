@@ -46,14 +46,13 @@ status | message
 		"domain":"QQ",
 		"mailAddress":"aaa@buaa.edu.cn",
 		"smtp":"smtp.buaa.edu.cn",
-                "smtpPort":465,
+		"smtpPort":465,
 		"pop3":"pop3.buaa.edu.cn",
 		"imap":"imap.163.com",
-                "imapPort":993
+		"imapPort":993
 	}
 }
 ```
-
 #### 部分字段说明
 
 字段 | 类型 | 说明
