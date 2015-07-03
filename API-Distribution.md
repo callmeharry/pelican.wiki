@@ -21,14 +21,16 @@ limit| 每页多少条
 	"message": "邮件列表获取成功",
 	"data": {
 		"count": "10",
-                "items": [{ "id": "2",
-                            "sender": "某人",
-                            "subject": "求职申请",
-                            "receiveTime": "2015-06-30 12:00:00",
-                            "isHandled": false,
-                         }]
+		"items": [{
+			"id": "2",
+			"sender": "某人",
+			"subject": "求职申请",
+			"receiveTime": "2015-06-30 12:00:00",
+			"isHandled": false,
+		}]
 	}
 }
+
 ```
 
 #### 获取失败
@@ -66,11 +68,12 @@ id | 邮件id
 	"message": "邮件内容获取成功",
 	"data": {
 		"id": "2",
-                "subject": "求职申请",
-                "content": "<html>blablabla</html>",
-                "receiveTime": "2015-06-30  12:00:00"
+		"subject": "求职申请",
+		"content": "<html>blablabla</html>",
+		"receiveTime": "2015-06-30  12:00:00"
 	}
 }
+
 ```
 
 #### 获取失败
@@ -105,6 +108,7 @@ status | message
 		"role": "邮件处理人员"
 	}]
 }
+
 ```
 
 #### 获取失败
