@@ -46,7 +46,7 @@ id | string | 邮件id
 sender | string | 发信人
 isHandled | boolean | 是否已处理，默认为false
 
-/distribution/getMailInfo `POST`
+/distribution/getMailInfo `GET`
 --
 
 获取特定邮件的内容
@@ -55,7 +55,7 @@ isHandled | boolean | 是否已处理，默认为false
 
 字段 | 说明
 ----|---
-id | 邮件id
+mailId | 邮件id
 
 ### 响应
 
