@@ -72,9 +72,9 @@ token | 识别用户的token
 mailAddress | 邮箱地址
 password | 邮箱密码
 smtp  | smtp服务器地址
-smtpHost  | smtp端口号 
+smtpPort  | smtp端口号 
 pop3 或 imap | pop3 或者 imap 服务器地址，两者只会有一个
-imapHost  | imap端口号
+imapPort  | imap端口号
 
 
 ### 响应
