@@ -14,6 +14,7 @@ page | 页码（每页30条）
 {
 	"apiVersion": "1.0",
 	"status": 0,
+        "pageCount": 3,
 	"list": [
 		{
 			"mailId":"123123",
