@@ -136,11 +136,7 @@ mailId | 邮件ID
 {
 	"apiVersion": "1.0",
 	"status": 0,
-	"title": "邮件标题",
-	"content": "邮件正文.....",
-	"senderName":"苍井空",
-	"senderMail":"cangjinkong@163.com",
-	"receiveTime":"2015-6-29T13:00"
+	"content":"(邮件内容，格式见前端wiki和后端mail的model)"
 }
 ```
 #### 获取失败
