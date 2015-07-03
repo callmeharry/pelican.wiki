@@ -53,7 +53,7 @@ content | 邮件内容
 {
 	"apiVersion": "1.0",
 	"status": 0,
-	"message": "回复成功"
+	"message": "success"
 }
 ```
 #### 发送失败
