@@ -126,8 +126,9 @@ status | message
 
 字段 | 类型 | 说明
 ----|-----|----
-id|string|邮件id
-receiverId | json数组 | 邮件处理人员id，可能为一个或多个
+mailId|string|邮件id
+handlerId|string|邮件处理人员id
+readerIds | json数组 | 有阅读权限的邮件处理人员
 
 
 ### 响应
