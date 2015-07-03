@@ -1,4 +1,4 @@
-/distribution/getMailList `POST`
+/distribution/getMailList `GET`
 --
 
 获取企业邮箱中所有邮件的列表
@@ -8,7 +8,6 @@
 字段 | 说明
 ----|---
 page | 第几页
-limit| 每页多少条
 
 ### 响应
 
