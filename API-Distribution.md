@@ -81,7 +81,7 @@ status | message
 ----|-----
 101|邮件内容获取失败
 
-/admin/handlers `GET`
+/distribution/handlers `GET`
 --
 
 获取系统中的邮件处理用户列表
@@ -147,4 +147,3 @@ status | message
 #### 补充说明
 
 邮件分发成功时，需要将该邮件的isHandled字段设为true
-
