@@ -147,4 +147,115 @@ status | message
 
 #### 补充说明
 
-邮件分发成功时，需要将该邮件的isHandled字段设为true
+邮件分发成功时，需要将该邮件的isDistributed字段设为true
+
+
+
+
+/mailTag `GET`
+--
+
+获取所有的邮件标签
+
+
+### 响应
+
+#### 获取成功
+
+```json
+{
+  "apiVersion": "1.0",
+  "status": 0,
+  "message": "获取成功",
+  "data": {
+    "count": 12,
+    "tags": [{
+      "id": "klasdjflksajf",
+      "tag": "紧急"
+    }, {
+      "id": "klasdjflksajf",
+      "tag": "运营业务"
+    }]
+  }
+}
+
+
+```
+
+#### 获取失败
+
+status | message
+----|-----
+101|获取失败
+
+
+
+/mailTag/add  `POST`
+--
+
+增加一个邮件标签
+
+
+### 参数
+
+字段 | 说明
+----|---
+tag | 需要添加的tag名
+
+
+### 响应
+
+#### 获取成功
+
+```json
+{
+  "apiVersion": "1.0",
+  "status": 0,
+  "message": "添加成功"
+}
+```
+
+#### 获取失败
+
+status | message
+----|-----
+1 | 没有权限
+101 | tag已存在
+102 | 添加失败
+
+
+
+/mailTag/delete  `POST`
+--
+
+删除一个邮件标签
+
+### 参数
+
+字段 | 说明
+----|---
+tagId | tag id
+tag | tag 名称
+
+> 以上两个参数只需要传一个。如果两个都传，以`tagId`为准
+
+
+### 响应
+
+#### 获取成功
+
+```json
+{
+  "apiVersion": "1.0",
+  "status": 0,
+  "message": "删除成功"
+}
+```
+
+#### 获取失败
+
+status | message
+----|-----
+1 | 没有权限
+101 | tag 不存在
+102 | 添加失败
