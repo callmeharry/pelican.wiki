@@ -45,8 +45,12 @@ status | message
 字段 | 说明
 ----|---
 token | 用户token
-title | 邮件标题
-content | 邮件内容
+subject | 邮件主题
+senderName | 发件人名字
+senderAddress | 发件人邮箱
+html | 邮件内容（html格式）
+text | 邮件内容（文本格式）
+to | 收件人邮箱，（例子：'bar@blurdybloop.com, baz@blurdybloop.com'，多个邮箱由逗号分隔）
 
 ### 响应
 
@@ -100,9 +104,12 @@ status | message
 字段 | 说明
 ----|---
 token | 用户token
-receiver | 收件人邮箱
-title | 邮件标题
-content | 邮件正文
+subject | 邮件主题
+senderName | 发件人名字
+senderAddress | 发件人邮箱
+html | 邮件内容（html格式）
+text | 邮件内容（文本格式）
+to | 收件人邮箱，（例子：'bar@blurdybloop.com, baz@blurdybloop.com'，多个邮箱由逗号分隔）
 
 ### 响应
 
