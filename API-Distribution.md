@@ -200,7 +200,7 @@ status | message
 
 字段 | 说明
 ----|---
-tag | 需要添加的tag名
+tagName | 需要添加的tag名
 
 
 ### 响应
@@ -211,7 +211,11 @@ tag | 需要添加的tag名
 {
   "apiVersion": "1.0",
   "status": 0,
-  "message": "添加成功"
+  "message": "添加成功",
+  "data": {
+     "id":"sasfdas",
+     "tagName":"紧急"
+  }
 }
 ```
 
