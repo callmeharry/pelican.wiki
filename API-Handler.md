@@ -54,12 +54,10 @@ status | message
 ----|---
 token | 用户token
 subject | 邮件主题
-senderName | 发件人名字
-senderAddress | 发件人邮箱
 html | 邮件内容（html格式）
 text | 邮件内容（文本格式）
 to | 收件人邮箱，（例子：'bar@blurdybloop.com, baz@blurdybloop.com'，多个邮箱由逗号分隔）
-checker | 审核人员id 如果不选择审核人员 此字段为空
+checker | 审核人员id 如果不选择审核人员 此字段为0
 
 ### 响应
 
@@ -114,11 +112,10 @@ status | message
 ----|---
 token | 用户token
 subject | 邮件主题
-senderName | 发件人名字
-senderAddress | 发件人邮箱
 html | 邮件内容（html格式）
 text | 邮件内容（文本格式）
 to | 收件人邮箱，（例子：'bar@blurdybloop.com, baz@blurdybloop.com'，多个邮箱由逗号分隔）
+checker | 审核人员id 此字段为0
 
 ### 响应
 
