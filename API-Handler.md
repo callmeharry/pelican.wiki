@@ -1,4 +1,4 @@
-/handler/list  `GET`
+/handler/unseen  `GET`
 --
 /handler/managed  `GET`
 --
@@ -162,7 +162,7 @@ status | message
 ----|-----
 101|获取失败
 
-/handlers/checkers `GET`
+/handler/checkers `GET`
 --
 
 获取系统中的邮件处理用户列表
