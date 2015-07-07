@@ -20,7 +20,8 @@ page | 页码（每页30条）
 			"mailId":"123123",
 			"title": "邮件1标题",
 			"receiveName": "苍井空",
-			"receiveTime":"2015-6-29T13:00"
+			"receiveTime":"2015-6-29T13:00",
+                        "content"
 		},
 		{
 			"mailId":"123321",
