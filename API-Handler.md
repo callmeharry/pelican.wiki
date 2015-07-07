@@ -1,6 +1,10 @@
 /email/list  `GET`
+/email/managed  `GET`
+/email/return  `GET`
+/email/sent  `GET`
+/email/checking  `GET`
 --
-处理人员获取待处理邮件列表
+处理人员获取待处理/已处理/已退回/已发送/审核中邮件列表
 ### 参数
 
 字段 | 说明
