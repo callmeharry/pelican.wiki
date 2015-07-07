@@ -20,8 +20,8 @@ page | 页码（每页30条）
 			"mailId":"123123",
 			"title": "邮件1标题",
 			"receiver": [
-                           address:"jiangmingyi@163.com",
-                           name:"蒋明懿"
+                           "address":"jiangmingyi@163.com",
+                           "name":"蒋明懿"
                         ],
 			"receiveTime":"2015-6-29T13:00",
                         "fromNow":"三天前"
@@ -30,7 +30,7 @@ page | 页码（每页30条）
 			"mailId":"12312324",
 			"title": "邮件2标题",
 			"receiver": [
-                           address:"jiangmingyi2@163.com",
+                           "address":"jiangmingyi2@163.com",
                            name:"蒋明懿2"
                         ],
 			"receiveTime":"2015-6-29T13:00",
@@ -68,8 +68,8 @@ page | 页码（每页30条）
 			"mailId":"123123",
 			"title": "邮件1标题",
 			"receiver": [
-                           address:"jiangmingyi@163.com",
-                           name:"蒋明懿"
+                           "address":"jiangmingyi@163.com",
+                           "name":"蒋明懿"
                         ],
 			"receiveTime":"2015-6-29T13:00",
                         "fromNow":"三天前",
@@ -79,8 +79,8 @@ page | 页码（每页30条）
 			"mailId":"12312324",
 			"title": "邮件2标题",
 			"receiver": [
-                           address:"jiangmingyi2@163.com",
-                           name:"蒋明懿2"
+                           "address":"jiangmingyi2@163.com",
+                           "name":"蒋明懿2"
                         ],
 			"receiveTime":"2015-6-29T13:00",
                         "fromNow":"两天前",
@@ -122,7 +122,7 @@ status | message
 ----|-----
 101|获取失败
 
-/check/detailDone `POST`
+/check/getMailInfo `GET`
 --
 查看已审核邮件详情
 ### 参数
@@ -139,8 +139,8 @@ mailId | 邮件ID
 	"apiVersion": "1.0",
 	"status": 0,
         "content":"(邮件内容，格式见前端wiki和后端mail的model)",
-        "ifPass":1 or 0,
-        "failReason":"哈哈哈哈哈哈"
+        "checkContent":"你是傻逼",
+        "isChecked":"returned"
 }
 ```
 #### 获取失败
