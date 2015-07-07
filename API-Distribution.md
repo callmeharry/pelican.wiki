@@ -20,6 +20,7 @@ page | 第几页
 	"message": "邮件列表获取成功",
 	"data": {
 		"count": "10",
+                "pageCount": "3",
 		"items": [{
 			"id": "2",
 			"sender": "某人",
@@ -129,6 +130,7 @@ status | message
 mailId|string|邮件id
 handlerId|string|邮件处理人员id
 readerIds | json数组 | 有阅读权限的邮件处理人员
+deadline|string|邮件处理时限
 
 
 ### 响应
