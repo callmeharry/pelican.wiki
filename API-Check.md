@@ -107,6 +107,7 @@ status | message
 ----|---
 token  | 用户token
 mailId | 邮件ID
+check | 审核是否通过("passed" | "failed")
 checkContent | 审核原因内容
 
 ### 响应
