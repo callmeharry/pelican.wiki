@@ -20,8 +20,10 @@ page | 页码（每页30条）
 			"mailId":"123123",
 			"title": "邮件1标题",
 			"receiver": [
+                           {
                            "address": "jiangmingyi@163.com",
                            "name": "蒋明懿"
+                            }
                         ],
 			"receiveTime": "2015-6-29T13:00",
                         "fromNow": "三天前"
@@ -29,10 +31,10 @@ page | 页码（每页30条）
 		{
 			"mailId":"12312324",
 			"title": "邮件2标题",
-			"receiver": [
+			"receiver": [{
                            "address": "jiangmingyi2@163.com",
-                           name: "蒋明懿2"
-                        ],
+                           "name": "蒋明懿2"
+                        }],
 			"receiveTime":"2015-6-29T13:00",
                         "fromNow":"两天前"
 		}
@@ -67,10 +69,10 @@ page | 页码（每页30条）
 		{
 			"mailId":"123123",
 			"title": "邮件1标题",
-			"receiver": [
+			"receiver": [{
                            "address": "jiangmingyi@163.com",
                            "name": "蒋明懿"
-                        ],
+                        }],
 			"receiveTime": "2015-6-29T13:00",
                         "fromNow": "三天前",
                         "isChecked": "checked"
@@ -78,10 +80,10 @@ page | 页码（每页30条）
 		{
 			"mailId": "12312324",
 			"title": "邮件2标题",
-			"receiver": [
+			"receiver": [{
                            "address":"jiangmingyi2@163.com",
                            "name":"蒋明懿2"
-                        ],
+                        }],
 			"receiveTime": "2015-6-29T13:00",
                         "fromNow": "两天前",
                         "isChecked": "returned"
