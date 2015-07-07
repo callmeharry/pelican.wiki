@@ -1,12 +1,12 @@
-/email/list  `GET`
+/handler/list  `GET`
 --
-/email/managed  `GET`
+/handler/managed  `GET`
 --
-/email/return  `GET`
+/handler/return  `GET`
 --
-/email/sent  `GET`
+/handler/sent  `GET`
 --
-/email/checking  `GET`
+/handler/checking  `GET`
 --
 处理人员获取待处理/已处理/已退回/已发送/审核中邮件列表
 ### 参数
@@ -45,7 +45,7 @@ status | message
 ----|-----
 101|获取失败
 
-/email/reply  `POST`
+/handler/reply  `POST`
 --
 处理人员回复邮件
 ### 参数
@@ -76,7 +76,7 @@ status | message
 ----|-----
 101|具体的错误信息
 
-/email/manage `POST`
+/handler/manage `POST`
 --
 处理人员将邮件标记为“已处理”
 
@@ -104,7 +104,7 @@ status | message
 ----|-----
 101|处理失败
 
-/email/send `POST`
+/handler/send `POST`
 --
 处理人员发送邮件
 
@@ -137,7 +137,7 @@ status | message
 ----|-----
 101|具体的错误信息
 
-/email/detail `GET`
+/handler/detail `GET`
 --
 获取邮件详细信息
 ### 参数
