@@ -133,13 +133,15 @@ page | 页码（每页30条）
 			"mailId":"123123",
 			"title": "邮件1标题",
 			"receiveName": "苍井空",
-			"receiveTime":"2015-6-29T13:00"
+			"receiveTime":"2015-6-29T13:00",
+                        "ifPass":1
 		},
 		{
 			"mailId":"123321",
 			"title": "邮件2标题",
 			"receiveName": "天海翼",
-			"receiveTime":"2015-6-29T13:00"
+			"receiveTime":"2015-6-29T13:00",
+                        "ifPass":0
 		}
 	]
 }
