@@ -7,6 +7,7 @@
 
 字段 | 说明
 ----|---
+type | 要获取的类型：有4类：`new`:待分发；`distributed`: 已分发； `outdated`: 已过期；`returned`: 已退回
 page | 第几页
 
 ### 响应
