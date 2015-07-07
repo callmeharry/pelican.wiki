@@ -152,3 +152,42 @@ mailId | 邮件ID
 status | message
 ----|-----
 101|获取失败
+
+/handlers/checkers `GET`
+--
+
+获取系统中的邮件处理用户列表
+### 参数
+
+字段 | 说明
+----|---
+token  | 用户token
+
+### 响应
+
+#### 获取成功
+
+```json
+"apiVersion": "1.0",
+"status": 0,
+"message": "获取成功",
+"data": {
+	"count": 123,
+	"users": [{
+		"id": "klasdjflksajf",
+		"username": "sss",
+		"role": "邮件审核人员"
+	}, {
+		"id": "klasdjflksajf",
+		"username": "sss",
+		"role": "邮件审核人员"
+	}]
+}
+
+```
+
+#### 获取失败
+
+status | message
+----|-----
+101|获取失败
