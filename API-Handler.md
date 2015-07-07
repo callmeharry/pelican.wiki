@@ -2,7 +2,7 @@
 --
 /handler/managed  `GET`
 --
-/handler/return  `GET`
+/handler/returned  `GET`
 --
 /handler/sent  `GET`
 --
