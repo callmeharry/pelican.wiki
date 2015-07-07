@@ -165,47 +165,6 @@ status | message
 101|用户名已存在
 
 
-/admin/user/update `POST`
---
-
-### 参数
-
-字段 | 说明
-----|---
-token | 识别用户的token
-id | 用户id
-username | 用户名
-role | 用户角色，包括：handler(邮件处理人员)、distribution(邮件分发人员)、check(邮件审核人员)、admin(管理员)
-
-
-### 响应
-
-#### 修改成功
-
-
-```json
-{
-	"apiVersion": "1.0",
-	"status": 0,
-	"message": "修改成功",
-	"data": {
-	    "id": "asdfasfasfsaf",
-	    "username": "sss",
-		"role": "系统管理员"
-	}
-}
-```
-
-
-#### 修改失败
-
-status | message
-----|-----
-1|没有权限
-101|用户不存在
-102|用户名已存在
-
-
 
 /admin/user/delete `POST`
 --
