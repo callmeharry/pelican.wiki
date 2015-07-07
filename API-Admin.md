@@ -134,7 +134,7 @@ status | message
 ----|---
 token | 识别用户的token
 username | 用户名
-role | 用户角色，包括：handler(邮件处理人员)、distribution(邮件分发人员)、check(邮件审核人员)、admin(管理员)
+role | 用户角色，包括：handler(邮件处理人员)、distributor(邮件分发人员)、checker(邮件审核人员)、admin(管理员)
 
 
 ### 响应
