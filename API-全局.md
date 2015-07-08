@@ -38,10 +38,10 @@ status | message
 
 ### 参数
 
-字段｜说明
------|---
-token|用户token
-id| 用户id
+字段 | 说明
+----|---
+token | 用户token
+id | 用户id
 
 ### 响应
 
@@ -58,4 +58,3 @@ id| 用户id
                      }
 }
 ```
-
