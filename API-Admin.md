@@ -168,7 +168,7 @@ status | message
 
 
 
-/admin/user/delete `POST`
+/admin/user/changePassword `POST`
 --
 
 ### 参数
@@ -177,21 +177,22 @@ status | message
 ----|---
 token | 识别用户的token
 id | 用户id
+password | 修改后的密码
 
 
 ### 响应
 
-#### 删除成功
+#### 修改成功
 
 ```json
 {
 	"apiVersion": "1.0",
 	"status": 0,
-	"message": "删除成功"
+	"message": "修改密码成功"
 }
 ```
 
-#### 删除失败
+#### 修改失败
 
 status | message
 ----|-----
