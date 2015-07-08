@@ -49,12 +49,13 @@ id| 用户id
 {                  "apiVersion":"0.1",
                    "status":0,
                    "message":"success",
-                    "data":
-                    {"_id":"5596938b6c6456be45d9d748",
+                    "data":{
+                     "_id":"5596938b6c6456be45d9d748",
                      "username":"dis",
                      "password":"123456",
                      "create_at":"2015-07-08T04:48:46.206Z",
-                      "role":"distributor"}
+                     "role":"distributor"
+                     }
 }
 ```
 
