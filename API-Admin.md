@@ -152,7 +152,7 @@ role | 用户角色，包括：handler(邮件处理人员)、distributor(邮件�
 	    "id": "asdfasfasfsaf",
 	    "username": "sss",
 		
-		"role": "系统管理员"
+		"role": "handler|distributor|checker"
 	}
 }
 ```
@@ -162,8 +162,9 @@ role | 用户角色，包括：handler(邮件处理人员)、distributor(邮件�
 
 status | message
 ----|-----
-1|没有权限
-101|用户名已存在
+101|没有权限
+102|用户名已存在
+103|不存在的用户角色
 
 
 
